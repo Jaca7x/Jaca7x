@@ -25,7 +25,7 @@ Sou apaixonado por desenvolver ideias e me aprofundo em diversos temas, desde co
 
 ## 🌐 API's
 <p align="left">
-  <img src="https://img.shields.io/badge/Meta%20API-000000?style=for-the-badge&logo=meta&logoColor=FF2D20" />
+  <img src="https://img.shields.io/badge/Meta%20API-000000?style=for-the-badge&logo=meta&logoColor=#0082fb" />
 </p>
 
 ## 🎮 Game Dev & Libraries
